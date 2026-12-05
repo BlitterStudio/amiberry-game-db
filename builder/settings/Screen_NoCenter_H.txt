@@ -26,3 +26,4 @@ VenusTheFlytrapNoIntro
 Zool
 ZoolAGA
 BrianTheLionAGA
+PinkPanther
