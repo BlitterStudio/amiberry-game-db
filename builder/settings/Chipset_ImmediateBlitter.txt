@@ -57,3 +57,4 @@ WheelsOnFire
 XOut1Disk
 XOut2Disk
 RoadkillCD32
+UltimateXTremeRacingCD
