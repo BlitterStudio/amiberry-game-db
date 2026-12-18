@@ -3,3 +3,4 @@ BattleIsle&DataDisks
 Historyline
 SpaceQuestEnhancedMT32
 SuperOffRoadNTSC
+AdventuresOfWillyBeamish
