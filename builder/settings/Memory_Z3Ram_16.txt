@@ -13,6 +13,10 @@ SuperSkidmarksFYEdLMCD
 SuperSkidmarksCD
 SuperSkidmarksLowMem
 SuperSkidmarksLMCD
+SuperSillySkidMarksCD
+SuperSillySkidMarksLMCD
+SuperSillySkidmarksCD
+SuperSillySkidmarksLMCD
 RoguecraftDX
 OutRunAmigaEditionAGA
 DarkSeedCD32

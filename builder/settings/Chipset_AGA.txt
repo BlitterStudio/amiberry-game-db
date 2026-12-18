@@ -23,6 +23,10 @@ SuperSkidmarksFYEdLMCD
 SuperSkidmarksCD
 SuperSkidmarksLowMem
 SuperSkidmarksLMCD
+SuperSillySkidMarksCD
+SuperSillySkidMarksLMCD
+SuperSillySkidmarksCD
+SuperSillySkidmarksLMCD
 WildCupSoccer
 Cyberpunks
 RoguecraftDX
