@@ -638,3 +638,4 @@ Zeewolf2
 Zoom
 RoguecraftDX
 Castles2CD32
+DiggersCD32

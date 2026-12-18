@@ -20,3 +20,4 @@ SuperSillySkidmarksLMCD
 RoguecraftDX
 OutRunAmigaEditionAGA
 DarkSeedCD32
+DiggersCD32
