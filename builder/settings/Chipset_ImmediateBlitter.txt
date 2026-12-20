@@ -59,3 +59,4 @@ XOut2Disk
 RoadkillCD32
 UltimateXTremeRacingCD
 ConquestsOfTheLongbowMT32
+CruiseForACorpse

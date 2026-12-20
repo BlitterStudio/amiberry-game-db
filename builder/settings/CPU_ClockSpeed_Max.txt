@@ -19,3 +19,4 @@ UltimateXTremeRacingCD
 BloodNetAGA
 BattleChessCD32
 ConquestsOfTheLongbowMT32
+CruiseForACorpse
