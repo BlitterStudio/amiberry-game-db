@@ -60,3 +60,6 @@ RoadkillCD32
 UltimateXTremeRacingCD
 ConquestsOfTheLongbowMT32
 CruiseForACorpse
+4DSportsDriving&MstrTrcks
+BiingAGADe
+SkyShapersAGA
