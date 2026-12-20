@@ -17,3 +17,4 @@ BeneathAStlSkyCD32
 RoadkillCD32
 UltimateXTremeRacingCD
 BloodNetAGA
+BattleChessCD32

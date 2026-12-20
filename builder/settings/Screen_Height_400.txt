@@ -58,7 +58,6 @@ BATDe
 BATFr
 BATIt
 BattleChess
-BattleChessCD32
 BattleChess2
 BillsTomatoGame
 BiplaneDuel
