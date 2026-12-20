@@ -1,0 +1,14 @@
+<game filename="Sky_Shapers_v1.1_WHDload" sha1="f82576789c6d1393fbecaf6750fdea6d1ce980d7">
+	<name>Sky Shapers</name>
+	<subpath>SkyShapersAGA</subpath>
+	<variant_uuid>076dd444-5d2c-52c9-a78b-71a8735f9327</variant_uuid>
+	<slave_count>1</slave_count>
+	<slave_default>SkyShapersAGA.slave</slave_default>
+	<slave_libraries>False</slave_libraries>
+	<slave number="1">
+		<filename>SkyShapersAGA.slave</filename>
+		<datapath>data</datapath>
+	</slave>
+	<hardware>
+	</hardware>
+</game>

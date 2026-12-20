@@ -20,3 +20,5 @@ BloodNetAGA
 BattleChessCD32
 ConquestsOfTheLongbowMT32
 CruiseForACorpse
+BiingAGADe
+SkyShapersAGA
