@@ -18,3 +18,4 @@ RoadkillCD32
 UltimateXTremeRacingCD
 BloodNetAGA
 BattleChessCD32
+ConquestsOfTheLongbowMT32

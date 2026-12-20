@@ -99,7 +99,6 @@ ColonelsBequest
 ConanTheCimmerian
 ConquestsOfCamelot
 ConquestsOfTheLongbow
-ConquestsOfTheLongbowMT32
 Corruption
 CovertAction
 CovertActionDe
