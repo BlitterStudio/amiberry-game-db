@@ -29,3 +29,4 @@ TestDrive2&DataDisks 18
 WarmUp 12
 BrianTheLionAGA 1
 ConquestsOfTheLongbowMT32 -10
+Zynaps 20
