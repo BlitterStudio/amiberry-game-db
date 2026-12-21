@@ -1,1 +1,2 @@
 Arkanoid 660
+ZanyGolfNTSC 670

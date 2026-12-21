@@ -498,6 +498,7 @@ ZakMcKrackenDe
 ZakMcKrackenFr
 ZakMcKrackenIt
 ZanyGolf
+ZanyGolfNTSC
 Zeewolf
 ZombiDe
 ZombiFr
