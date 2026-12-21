@@ -493,7 +493,6 @@ WorldCircuit
 WorldGames
 WorldTourGolf
 Wreckers
-Xenomorph
 XIt
 ZakMcKrackenDe
 ZakMcKrackenFr
