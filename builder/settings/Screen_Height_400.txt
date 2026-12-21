@@ -503,5 +503,4 @@ Zeewolf
 Zombi
 ZombiDe
 ZombiFr
-ZombieApocalypse
 Zoom
