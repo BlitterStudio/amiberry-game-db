@@ -31,3 +31,4 @@ BrianTheLionAGA 1
 ConquestsOfTheLongbowMT32 -10
 ZanyGolfNTSC 35
 Zynaps 20
+WarInTheGulf 80
