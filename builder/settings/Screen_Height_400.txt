@@ -478,7 +478,6 @@ Windwalker
 WingCommander
 WingCommanderDe
 WingCommanderCD32
-Wings
 WingsOfFury
 WingsOfFuryChip
 WingsOfFuryFast
