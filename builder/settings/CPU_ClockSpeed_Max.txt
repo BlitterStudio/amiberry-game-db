@@ -30,3 +30,4 @@ WackyRaces
 WacusTheDetectivePl
 WalkerCrunched
 WarInTheGulf
+Waxworks
