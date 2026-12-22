@@ -461,7 +461,6 @@ Virus
 Viz
 Warhead
 WarlocksQuest
-Warlords
 Waterloo
 WCLeaderBoard
 WCLeaderBoard&DataDisks
