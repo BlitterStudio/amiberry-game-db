@@ -461,7 +461,6 @@ Virus
 Viz
 Warhead
 WarlocksQuest
-Waterloo
 WCLeaderBoard
 WCLeaderBoard&DataDisks
 WeenTheProphecy
