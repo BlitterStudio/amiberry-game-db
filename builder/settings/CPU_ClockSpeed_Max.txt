@@ -28,3 +28,4 @@ Zeewolf2
 Wings
 WackyRaces
 WacusTheDetectivePl
+WalkerCrunched
