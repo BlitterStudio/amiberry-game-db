@@ -468,7 +468,6 @@ WeenTheProphecyEs
 WeenTheProphecyFr
 WeenTheProphecyIt
 Whizz
-WhoFramedRogerRabbit
 WhoFramedRogerRabbitPR
 Windwalker
 WingCommander
