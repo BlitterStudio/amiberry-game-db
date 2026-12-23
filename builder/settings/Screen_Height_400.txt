@@ -463,7 +463,6 @@ Warhead
 WarlocksQuest
 WCLeaderBoard
 WCLeaderBoard&DataDisks
-WeenTheProphecy
 WeenTheProphecyDe
 WeenTheProphecyEs
 WeenTheProphecyFr
