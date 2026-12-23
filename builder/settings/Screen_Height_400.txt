@@ -472,7 +472,6 @@ WhoFramedRogerRabbitPR
 Windwalker
 WingCommanderDe
 WingCommanderCD32
-WingsOfFury
 WingsOfFuryChip
 WingsOfFuryFast
 WinterGames
