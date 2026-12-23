@@ -474,7 +474,6 @@ WingCommanderDe
 WingCommanderCD32
 WingsOfFuryChip
 WingsOfFuryFast
-WinterGames
 WinterOlympics
 Wizardry6BaneCosmicForg
 Wizardry6BaneCosmicForgDe
