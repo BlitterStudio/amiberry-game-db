@@ -470,7 +470,6 @@ WeenTheProphecyIt
 Whizz
 WhoFramedRogerRabbitPR
 Windwalker
-WingCommander
 WingCommanderDe
 WingCommanderCD32
 WingsOfFury
