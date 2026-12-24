@@ -476,7 +476,6 @@ WingsOfFuryFast
 Wizardry6BaneCosmicForgDe
 WorldCircuit
 WorldGames
-Wreckers
 XIt
 ZakMcKrackenDe
 ZakMcKrackenFr
