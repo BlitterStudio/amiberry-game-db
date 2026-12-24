@@ -68,4 +68,3 @@ Universe
 UniverseCD32
 Unreal
 UnrealNTSC
-WorldsOfLegend
