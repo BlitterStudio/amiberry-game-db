@@ -39,3 +39,4 @@ WheelsOnFireAGA 30
 Wicked 62
 WormsDCAGA8MB 24
 WormsDCAGA 24
+Worms1MB 22
