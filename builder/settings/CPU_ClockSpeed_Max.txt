@@ -31,3 +31,4 @@ WacusTheDetectivePl
 WalkerCrunched
 WarInTheGulf
 Waxworks
+Wolfpack

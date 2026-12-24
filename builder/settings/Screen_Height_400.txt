@@ -476,7 +476,6 @@ WingsOfFuryChip
 WingsOfFuryFast
 Wizardry6BaneCosmicForg
 Wizardry6BaneCosmicForgDe
-Wolfpack
 WoodysWorld
 WorldCircuit
 WorldGames
