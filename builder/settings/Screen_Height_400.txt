@@ -477,7 +477,6 @@ WingsOfFuryFast
 Wizardry6BaneCosmicForg
 Wizardry6BaneCosmicForgDe
 Wolfpack
-Wonderland
 WoodysWorld
 WorldCircuit
 WorldGames
