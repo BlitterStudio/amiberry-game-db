@@ -15,3 +15,4 @@ WormsDCAGA 50
 Worms1MB 58
 WormsDCAGA12MB 50
 ZillionDreams 0
+Worms2MB 58

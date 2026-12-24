@@ -15,6 +15,5 @@ PrimeMover
 RevengeOfMutantCamels2
 TZer0DemoAGA
 Worms
-Worms2MB
 Zarathrusta
 OutRunAmigaEditionAGA
