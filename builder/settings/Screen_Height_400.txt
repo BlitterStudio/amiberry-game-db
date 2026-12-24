@@ -475,7 +475,6 @@ WingCommanderCD32
 WingsOfFuryChip
 WingsOfFuryFast
 Wizardry6BaneCosmicForgDe
-WoodysWorld
 WorldCircuit
 WorldGames
 WorldTourGolf
