@@ -18,7 +18,6 @@ Worms
 Worms2MB
 Worms1MB
 WormsDCAGA
-WormsDCAGA8MB
 WormsDCAGA12MB
 Zarathrusta
 OutRunAmigaEditionAGA

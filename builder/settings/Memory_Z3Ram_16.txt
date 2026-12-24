@@ -22,3 +22,4 @@ OutRunAmigaEditionAGA
 DarkSeedCD32
 DiggersCD32
 SkyShapersAGA
+WormsDCAGA8MB
