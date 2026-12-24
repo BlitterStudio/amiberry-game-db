@@ -24,3 +24,4 @@ DiggersCD32
 SkyShapersAGA
 WormsDCAGA8MB
 WormsAVICD32
+WormsDCAGA12MB
