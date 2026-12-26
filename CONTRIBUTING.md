@@ -128,6 +128,8 @@ A game subpath may appear in at most one file in each of these groups:
 - **Port 0 control**: `Control_Port0_Mouse.txt`, `Control_Port0_CD32.txt`
 - **Port 1 control**: `Control_Port1_Mouse.txt`, `Control_Port1_CD32.txt`
 
+Ports are numbered from 0 here, as in the database (`port0`, `port1`) and in `.uae` files (`joyport0`, `joyport1`). Amiberry's Input panel numbers them from 1, the way Amiga manuals and games do ("joystick in port 2"): port 0 is the mouse port, **Port 1** in the panel, and port 1 is the joystick port, **Port 2** in the panel. The same applies to custom controller mappings: `joyport1_...` lines belong to the controller in the panel's Port 2.
+
 ### Automatic Rules and Hardware Inheritance
 
 The converter applies these rules before settings files:
