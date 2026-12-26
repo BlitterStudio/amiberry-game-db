@@ -450,7 +450,6 @@ TrexWarrior
 TVSportsBasketball
 TwinWorld
 Ultima4
-Ultima4NTSC
 Uninvited
 Viz
 Warhead

@@ -35,3 +35,4 @@ Wolfpack
 WorldCircuitNTSC
 Vette!
 Ultima6
+Ultima4NTSC
