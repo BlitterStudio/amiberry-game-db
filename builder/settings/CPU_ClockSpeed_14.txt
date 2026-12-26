@@ -3,3 +3,4 @@ WCLeaderBoard&DataDisks
 Worms2MB
 Voyager
 UltimatePinballQuest
+UltimateGolf
