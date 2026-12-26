@@ -108,7 +108,6 @@ Croak
 CurseOfEnchantia
 CurseOfTheAzureBonds
 Cybercon3
-DalekAttack
 Damocles
 DarkQueenOfKrynn
 DefenderOfTheCrown
