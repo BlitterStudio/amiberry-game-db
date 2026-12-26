@@ -452,7 +452,6 @@ TwinWorld
 Ultima4
 Ultima4NTSC
 Uninvited
-Utopia
 Utopia&NewWorlds
 Viz
 Warhead
