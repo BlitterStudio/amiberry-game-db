@@ -116,8 +116,8 @@ body:
   - type: dropdown
     id: port0
     attributes:
-      label: Port 0 / mouse port (all versions)
-      description: Mouse here also makes mouse the primary control.
+      label: Mouse port (all versions)
+      description: Port 1 in Amiberry's Input panel; port 0 in the database and in .uae files (joyport0). Mouse here also makes mouse the primary control.
       options:
         - No change
         - Joystick
@@ -128,7 +128,8 @@ body:
   - type: dropdown
     id: port1
     attributes:
-      label: Port 1 / joystick port (all versions)
+      label: Joystick port (all versions)
+      description: Port 2 in Amiberry's Input panel; port 1 in the database and in .uae files (joyport1).
       options:
         - No change
         - Joystick

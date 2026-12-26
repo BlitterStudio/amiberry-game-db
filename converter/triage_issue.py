@@ -82,8 +82,8 @@ HEADING_KEYS = {
     "cpu (all versions)": "cpu",
     "cpu clock speed (all versions)": "cpu clock speed",
     "zorro iii ram (all versions)": "zorro iii ram",
-    "port 0 / mouse port (all versions)": "port 0",
-    "port 1 / joystick port (all versions)": "port 1",
+    "mouse port (all versions)": "port 0",
+    "joystick port (all versions)": "port 1",
     "screen height (all versions)": "screen height",
     "screen width (all versions)": "screen width",
     "horizontal screen offset (all versions)": "horizontal screen offset",
@@ -94,6 +94,8 @@ HEADING_KEYS = {
     "data path (this archive)": "data path",
     "custom controller mappings (all versions)": "custom controller mappings",
     "additional notes": "additional notes",
+    "port 0 / mouse port (all versions)": "port 0",
+    "port 1 / joystick port (all versions)": "port 1",
     "chipset": "chipset",
     "cpu": "cpu",
     "primary control": "primary control",
@@ -383,12 +385,12 @@ def plan(form: dict[str, str], entry: dict, settings: EditableSettings, games: l
         else:
             problems.append(f"Unsupported Z3 RAM size `{z3}`.")
 
-    for n, heading in enumerate(("port 0", "port 1")):
+    for n, (heading, role) in enumerate((("port 0", "mouse port"), ("port 1", "joystick port"))):
         value = field(form, heading).lower()
         if value in PORT_NAMES:
             wanted_ports[n] = PORT_NAMES[value]
         elif value:
-            problems.append(f"Unsupported {heading} setting `{value}` (supported: Joystick, Mouse, CD32 pad).")
+            problems.append(f"Unsupported {role} setting `{value}` (supported: Joystick, Mouse, CD32 pad).")
     legacy_control = field(form, "primary control").lower()
     if legacy_control == "mouse":
         wanted_ports[0] = "mouse"
