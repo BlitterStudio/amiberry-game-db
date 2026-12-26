@@ -76,6 +76,7 @@ To find a game's subpath, look at the "Game folder" line in the triage bot's com
 | `Memory_Z3Ram_32.txt` | Add 32 MB Zorro III RAM; turns off 24-bit addressing. |
 | `Memory_Z3Ram_64.txt` | Add 64 MB Zorro III RAM; turns off 24-bit addressing. |
 | `Memory_Z3Ram_128.txt` | Add 128 MB Zorro III RAM; turns off 24-bit addressing. |
+| `Screen_FilteredLowRes.txt` | Turn on **Filtered low resolution**, which averages neighbouring pixels when the Amiga's resolution is higher than Amiberry's output. For games that mix colours from super-hires pixels. Needs an Amiberry version after 8.6.0. |
 | `Screen_Height_400.txt` | Force screen height to 400. |
 | `Screen_Height_432.txt` | Force screen height to 432. |
 | `Screen_Height_480.txt` | Force screen height to 480. |

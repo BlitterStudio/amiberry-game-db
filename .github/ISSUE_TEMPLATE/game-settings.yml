@@ -174,6 +174,7 @@ body:
         - label: Immediate blitter
         - label: No horizontal centering
         - label: No vertical centering
+        - label: Filtered low resolution
         - label: Needs extra libraries (e.g. xpk)
         - label: Needs ExpChip (expansion memory in Chip RAM)
 
