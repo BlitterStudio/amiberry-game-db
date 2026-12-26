@@ -456,7 +456,6 @@ Ultima4NTSC
 Uninvited
 Utopia
 Utopia&NewWorlds
-Virus
 Viz
 Warhead
 WarlocksQuest
