@@ -52,6 +52,7 @@ FLAG_FILES = (
     "Control_Port1_CD32.txt",
     "Control_Port1_Mouse.txt",
     *CPU_EMULATION_FILES,
+    "Screen_FilteredLowRes.txt",
     "Screen_NoCenter_H.txt",
     "Screen_NoCenter_V.txt",
     "WHD_ExpChip.txt",
@@ -98,6 +99,7 @@ CONTROLLED_HARDWARE_KEYS = frozenset({
     "cpu_exact", "fast_copper", "jit", "ntsc", "primary_control", "port0",
     "port1", "screen_autoheight", "screen_height", "screen_width",
     "screen_centerh", "screen_centerv", "screen_offseth", "screen_offsetv",
+    "screen_lores_filtered",
 })
 
 
@@ -247,6 +249,8 @@ def settings_hardware(filename: str, subpath: str, settings: Settings) -> dict:
         hw["screen_offseth"] = offset_h
     if offset_v is not None:
         hw["screen_offsetv"] = offset_v
+    if listed("Screen_FilteredLowRes.txt"):
+        hw["screen_lores_filtered"] = True
     if z3:
         hw["z3_ram"] = z3
 

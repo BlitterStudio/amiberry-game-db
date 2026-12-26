@@ -28,7 +28,8 @@ def parse_hardware(text: str) -> dict:
     hw = {}
     # Known boolean fields
     bool_fields = {"screen_autoheight", "ntsc", "jit", "cpu_compatible",
-                   "cpu_24bitaddressing", "cpu_exact", "slave_libraries"}
+                   "cpu_24bitaddressing", "cpu_exact", "slave_libraries",
+                   "screen_lores_filtered"}
     # Known integer fields
     int_fields = {"screen_height", "screen_width", "screen_offseth",
                   "screen_offsetv", "fast_ram", "z3_ram", "chip_ram"}

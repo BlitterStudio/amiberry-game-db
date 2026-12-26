@@ -101,6 +101,7 @@
         "screen_centerv": { "type": "string" },
         "screen_offseth": { "type": "integer" },
         "screen_offsetv": { "type": "integer" },
+        "screen_lores_filtered": { "type": "boolean" },
         "ntsc": { "type": "boolean" },
         "fast_ram": { "type": "integer" },
         "z3_ram": { "type": "integer" },

@@ -42,6 +42,7 @@ FLAG_LABELS = {
     "immediate blitter": "Chipset_ImmediateBlitter.txt",
     "no horizontal centering": "Screen_NoCenter_H.txt",
     "no vertical centering": "Screen_NoCenter_V.txt",
+    "filtered low resolution": "Screen_FilteredLowRes.txt",
     "needs extra libraries (e.g. xpk)": "WHD_Libraries.txt",
     "needs expchip (expansion memory in chip ram)": "WHD_ExpChip.txt",
     "ntsc mode required": "Chipset_ForceNTSC.txt",
