@@ -80,7 +80,6 @@ TanksFurry
 TennisChamps
 TinyTroops
 TipOff
-Ugh
 Vyrus
 WheelsOnFire
 WonderDog

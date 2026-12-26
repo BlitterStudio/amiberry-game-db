@@ -16,3 +16,4 @@ Worms2MB 530
 Vette! 576
 VictoryRoad 420
 VortexNTSC 500
+Ugh 500
