@@ -64,7 +64,6 @@ Turrican2
 Turrican2Demo
 TyphoonThompson
 UniversalWarrior
-Universe
 UniverseCD32
 Unreal
 UnrealNTSC
