@@ -63,5 +63,4 @@ Troddlers
 Turrican2
 Turrican2Demo
 TyphoonThompson
-Unreal
 UnrealNTSC
