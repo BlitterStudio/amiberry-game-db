@@ -17,3 +17,4 @@ Vette! 576
 VictoryRoad 420
 VortexNTSC 500
 Ugh 500
+DarkCastleNTSC 390

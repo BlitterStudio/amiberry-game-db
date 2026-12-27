@@ -49,3 +49,4 @@ Viz 42
 VortexNTSC 5
 Ugh 32
 WarlocksQuest 44
+DarkCastleNTSC 50

@@ -20,3 +20,4 @@ Vette! 0
 VictoryRoad 101
 VortexNTSC 30
 Ugh 68
+DarkCastleNTSC 76
