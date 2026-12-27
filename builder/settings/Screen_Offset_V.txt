@@ -51,3 +51,4 @@ Ugh 32
 WarlocksQuest 44
 DarkCastleNTSC 50
 DarkCastle 38
+DarkQueenOfKrynn 10

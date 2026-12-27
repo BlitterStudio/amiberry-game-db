@@ -109,7 +109,6 @@ CurseOfEnchantia
 CurseOfTheAzureBonds
 Cybercon3
 Damocles
-DarkQueenOfKrynn
 DefenderOfTheCrown
 Deflektor
 DejaVu2LostInLasVegas
