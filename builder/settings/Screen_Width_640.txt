@@ -130,3 +130,4 @@ Wicked
 Worms1MB
 Worms2MB
 DarkCastleNTSC
+DarkCastle
