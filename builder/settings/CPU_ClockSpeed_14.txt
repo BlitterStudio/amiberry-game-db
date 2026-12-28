@@ -5,3 +5,4 @@ Voyager
 UltimatePinballQuest
 UltimateGolf
 UnderPressure
+DeathMask
