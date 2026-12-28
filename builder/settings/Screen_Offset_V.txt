@@ -53,3 +53,4 @@ DarkCastleNTSC 50
 DarkCastle 38
 DarkQueenOfKrynn 10
 DebutPlanetSimulation 92
+DeconstructionAGA 10
