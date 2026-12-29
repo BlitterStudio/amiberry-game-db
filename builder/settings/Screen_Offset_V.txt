@@ -54,4 +54,5 @@ DarkCastle 38
 DarkQueenOfKrynn 10
 DebutPlanetSimulation 92
 DeconstructionAGA 10
-Deliverance512k 42
+Deliverance 38
+Deliverance512k 38
