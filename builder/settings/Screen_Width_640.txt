@@ -133,3 +133,4 @@ DarkCastleNTSC
 DarkCastle
 DarkQueenOfKrynn
 DebutPlanetSimulation
+Deliverance512k

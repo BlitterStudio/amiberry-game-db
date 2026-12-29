@@ -21,3 +21,4 @@ DarkCastleNTSC 390
 DarkQueenOfKrynn 456
 DebutPlanetSimulation 420
 DeconstructionAGA 560
+Deliverance512k 504
