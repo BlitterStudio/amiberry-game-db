@@ -30,7 +30,6 @@ Commando
 CrystalKingdomDizzy
 Cyberpunks
 Cytron
-DimosQuest
 DragonsLair
 DragonsLairEscapeDemoNTSC
 DragonsLairEscapeFast
@@ -85,3 +84,7 @@ WheelsOnFire
 WonderDog
 Deliverance
 Deliverance512k
+DisposableHero
+DisposableHeroCD32
+DisposableHeroFast
+Ditris

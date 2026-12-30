@@ -133,3 +133,9 @@ DarkCastleNTSC
 DarkCastle
 DarkQueenOfKrynn
 DebutPlanetSimulation
+Detroit
+DetroitAGA
+DetroitAGAFr
+DetroitFr
+Disc
+Ditris

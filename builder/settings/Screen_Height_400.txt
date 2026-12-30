@@ -113,6 +113,8 @@ DefenderOfTheCrown
 DejaVuANightmareComesTrue
 Detroit
 DetroitAGA
+DetroitAGAFr
+DetroitFr
 DickTracyAdventure
 Disc
 Dominium

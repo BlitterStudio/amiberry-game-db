@@ -27,3 +27,12 @@ DebutPlanetSimulation 76
 DeconstructionAGA 36
 Deliverance 44
 Deliverance512k 44
+Detroit 76
+DetroitAGA 76
+DetroitAGAFr 76
+DetroitFr 76
+Disc 76
+DisposableHero 42
+DisposableHeroCD32 42
+DisposableHeroFast 42
+Ditris 76
