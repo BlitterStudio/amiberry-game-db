@@ -164,6 +164,8 @@ DeluxeGalaga
 DeluxeGalagaAGA
 Detroit
 DetroitAGA
+DetroitAGAFr
+DetroitFr
 DieHard2
 DiggersAGA
 Dominium

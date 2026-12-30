@@ -58,6 +58,8 @@ Deliverance 38
 Deliverance512k 38
 Detroit 32
 DetroitAGA 38
+DetroitAGAFr 38
+DetroitFr 32
 Disc 38
 DisposableHero 14
 DisposableHeroCD32 14
