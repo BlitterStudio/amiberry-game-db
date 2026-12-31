@@ -36,3 +36,7 @@ DisposableHero 42
 DisposableHeroCD32 42
 DisposableHeroFast 42
 Ditris 76
+DonaldsAlphabetChase 76
+DragonsLair2 44
+DragonsLair3 44
+DragonsLairEscapeDemoNTSC 44

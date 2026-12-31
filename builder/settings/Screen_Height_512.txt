@@ -31,7 +31,6 @@ CrystalKingdomDizzy
 Cyberpunks
 Cytron
 DragonsLair
-DragonsLairEscapeDemoNTSC
 DragonsLairEscapeFast
 DragonsLairEscapeSlow
 DragonsLair&EscapeFast
