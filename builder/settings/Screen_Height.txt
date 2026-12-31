@@ -21,3 +21,6 @@ DarkCastleNTSC 390
 DarkQueenOfKrynn 456
 DebutPlanetSimulation 420
 DeconstructionAGA 560
+DragonsLair2 470
+DragonsLair3 470
+DragonsLairEscapeDemoNTSC 460

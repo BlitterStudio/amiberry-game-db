@@ -17,12 +17,10 @@ Cybernoid2
 DonkTheSamuraiDuck
 DonkTheSamuraiDuckAGA
 DragonsLair
-DragonsLairEscapeDemoNTSC
 DragonsLairEscapeFast
 DragonsLairEscapeSlow
 DragonsLair&EscapeFast
 DragonsLair&EscapeSlow
-DragonsLair2
 DynamiteDux
 EnemyTempestOfViolence
 EnemyTempestOfViolenceDe
@@ -139,3 +137,4 @@ DetroitAGAFr
 DetroitFr
 Disc
 Ditris
+DonaldsAlphabetChase
